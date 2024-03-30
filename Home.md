@@ -31,7 +31,7 @@ diffease = { group = "io.github.nuclominus", name = "diffease", version.ref = "d
 
 # Usage
 
-### 1. [Basic usage](https://github.com/Nuclominus/DiffEase/wiki/1.-Basic-Usage)
+### 1. [Basic usage. Simple Adapter](https://github.com/Nuclominus/DiffEase/wiki/1.-Basic-Usage.-Simple-Adapter)
 ### 2. [Advanced usage. MultiType adapter](https://github.com/Nuclominus/DiffEase/wiki/2.-Advanced-usage.-MultiType-adapter)
 
 ## Contributing
