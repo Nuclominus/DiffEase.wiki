@@ -2,7 +2,7 @@ Full example of base adapter implementation you can find [here](https://github.c
 
 Here's a short example of how you can use **DiffEase** to create a simple recycler view adapter:
 
-### First
+### First step
 ```kotlin
 /**
  * Implement adapter with specifying the data type and the supported data type. 
@@ -13,7 +13,7 @@ class SimpleDiffAdapter() : DiffEaseAdapter<MultiMock, BaseViewHolder<MultiMock>
 }
 ```
 
-### Second
+### Second step
 In the adapter you can/should change the default implementation of the diff callback
 
 ```kotlin
@@ -24,7 +24,7 @@ override fun <TInput : MultiMock> getDiffCallback(
     ): DiffResultCallback<MultiMock, TInput> = baseDiffCallback(oldItems, newItems)
 ```
 
-### Third
+### Third step
 Update adapter
 
 ```kotlin
