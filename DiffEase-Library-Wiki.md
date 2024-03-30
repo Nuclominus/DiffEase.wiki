@@ -1,5 +1,3 @@
-# DiffEase Library Wiki
-
 Welcome to the official wiki for the **DiffEase** library! **DiffEase** is a library for creating progressive recycler view adapters without using `notifyDataSetChanged` and based on DiffUtils. This wiki serves as a comprehensive guide to help you get started with using **DiffEase** in your Android projects.
 
 ## Getting Started
