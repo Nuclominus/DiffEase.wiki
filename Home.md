@@ -29,6 +29,10 @@ diffease = <diffeaseVersion>
 diffease = { group = "io.github.nuclominus", name = "diffease", version.ref = "diffease" }
 ```
 
+# Usage
+
+### 1. [Basic usage](https://github.com/Nuclominus/DiffEase/wiki/Basic-Usage)
+
 ## Contributing
 
 We welcome contributions to the **DiffEase** library! If you have any ideas for improvements or bug fixes, feel free to open an issue or submit a pull request on GitHub.
