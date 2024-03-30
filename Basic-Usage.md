@@ -3,10 +3,11 @@ Full example of base adapter implementation you can find [here](https://github.c
 Here's a short example of how you can use **DiffEase** to create a simple recycler view adapter:
 
 ### First step
+Implement adapter with specifying the data type and the supported data type.
+To support multiple cell types, we specify not an explicit viewholder type, but a generic one. 
 ```kotlin
 /**
- * Implement adapter with specifying the data type and the supported data type. 
- * To support multiple cell types, we specify not an explicit viewholder type, but a generic one. 
+ * Adapter implementation
  */
 class SimpleDiffAdapter() : DiffEaseAdapter<MultiMock, BaseViewHolder<MultiMock>>() {
     ...
