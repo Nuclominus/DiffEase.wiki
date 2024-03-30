@@ -1,6 +1,6 @@
 Full example of base adapter implementation you can find [here](https://github.com/Nuclominus/DiffEase/tree/master/sample/src/main/java/com/nuclominus/diffease/sample/screen/simple) in sample app
 
-Here's a short example of how you can use **DiffEase** to create a simple recycler view adapter:
+Here's a short example of how you can use **DiffEase** to create a simple recycler view adapter with one type model:
 
 ### First step
 Implement adapter with specifying the data type and the supported data type.
